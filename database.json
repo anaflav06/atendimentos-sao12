@@ -7828,5 +7828,14 @@
     "telefone": "(21) 99001-6037",
     "email": "compras@seteservic.com.br",
     "numero_cotacao": "78125821"
+  },
+  {
+    "data": "30/11/2026",
+    "hora": "17:01:02",
+    "funcionario": "PAULO HENRIQUE",
+    "nome_cliente": "FERNANDO",
+    "telefone": "(21) 99001-6037",
+    "email": "NÃO INFORMADO",
+    "numero_cotacao": "78125821"
   }
 ]
