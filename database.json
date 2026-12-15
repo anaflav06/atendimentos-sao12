@@ -8701,5 +8701,14 @@
     "telefone": "(11) 2946-4646",
     "email": "vendas07@telbra.com.br",
     "numero_cotacao": "50003380"
+  },
+  {
+    "data": "15/12/2026",
+    "hora": "13:48:30",
+    "funcionario": "PAULO SERGIO",
+    "nome_cliente": "JOSIAS",
+    "telefone": "(11) 94978-5645",
+    "email": "NÃO INFORMADO",
+    "numero_cotacao": "50358512"
   }
 ]
